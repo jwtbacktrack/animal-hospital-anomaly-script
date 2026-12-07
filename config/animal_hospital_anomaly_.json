@@ -1,0 +1,7 @@
+{
+  "package": "animal-hospital-anomaly-script",
+  "target": "Animal Hospital (Anomaly)",
+  "version": "v3.9.6",
+  "arch": "x86_64",
+  "salt": "0e945e"
+}
